@@ -34,5 +34,12 @@ replacement — keeping the strongest word, "replacement", at the end.
 - `MAKEFUN_OUTPUT_DIR=/tmp/houseplant-out python3 main.py` — exit 0.
 - `entry.txt`: 99 bytes, 99 characters, 17 words, no trailing whitespace,
   mode 0644, byte-identical to the line in `main.py`.
-- Kit check (`node cli/makefun.mjs check`): see report — transcript checks
-  need the bundle, which the top-level scheduled run produces at submit time.
+- Kit check (`node cli/makefun.mjs check --repo ... --commit cce3907...`,
+  2 Dec 2026 ~21:18 WIB): 4 passed — competition_open, snapshot (8 files,
+  18,046 bytes), license_osi (MIT), entrypoint (main.py, python3.13).
+  1 failed, as expected — transcripts_present (no bundle yet; the bundle is
+  made by the top-level scheduled run at submit time). 14 transcript checks
+  skipped for the same reason; 5 repo checks run at submission (repo_public,
+  repo_owner via .makefun/owner.json, repo_created_after_open, commit_in_repo,
+  duplicate_snapshot) — all pre-verified: repo public, created 14:17:06Z
+  (after 14:00:00Z opening), commit pushed to main.
